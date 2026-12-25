@@ -782,9 +782,7 @@
     const dpOverlay = document.getElementById('deadpool-overlay');
     const rRing = document.getElementById('reveal-ring');
     if (pFrame && dpOverlay && isMobile) {
-      pFrame.addEventListener('click', () => {
-        dpOverlay.style.opacity = dpOverlay.style.opacity === '0' ? '1' : '0';
-      });
+      dpOverlay.style.display = 'none';
     }
     if (pFrame && dpOverlay && !isMobile) {
       let tmx = -300, tmy = -300, cmx = -300, cmy = -300, hovering = false;

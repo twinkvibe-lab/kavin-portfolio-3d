@@ -758,11 +758,11 @@
       aboutView.classList.toggle('hidden', name !== 'about');
       workView.classList.toggle('hidden', name !== 'work');
       projectsView.classList.toggle('hidden', name !== 'projects');
-      if (ironmanToggle) {
+      if (!isMobile && ironmanToggle) {
         const imOn = name === 'work';
         if (ironmanToggle.checked !== imOn) ironmanToggle.checked = imOn;
       }
-      if (thorToggle) {
+      if (!isMobile && thorToggle) {
         const thOn = name === 'projects';
         if (thorToggle.checked !== thOn) thorToggle.checked = thOn;
       }

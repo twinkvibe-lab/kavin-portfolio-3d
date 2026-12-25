@@ -626,7 +626,11 @@
       }
       requestAnimationFrame(drawDust);
     }
-    drawDust();
+    if (!isMobile) {
+      drawDust();
+    } else {
+      dustCanvas.style.display = 'none';
+    }
 
     // 3. Certificates Data (from Kavin B's 4 uploaded PDFs)
     const CERTIFICATES = [
@@ -777,7 +781,7 @@
     const pFrame = document.getElementById('portrait-frame');
     const dpOverlay = document.getElementById('deadpool-overlay');
     const rRing = document.getElementById('reveal-ring');
-    if (pFrame && dpOverlay) {
+    if (pFrame && dpOverlay && !isMobile) {
       let tmx = -300, tmy = -300, cmx = -300, cmy = -300, hovering = false;
       pFrame.addEventListener('pointermove', (e) => {
         const r = pFrame.getBoundingClientRect();

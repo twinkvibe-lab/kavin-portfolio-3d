@@ -6,17 +6,16 @@
   <title>Kavin B — Mobile Portfolio</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <style>
     :root {
-      --bg: #05070e;
-      --surface: rgba(16, 22, 38, 0.86);
-      --border: rgba(255, 255, 255, 0.14);
-      --text: #f4f7ff;
-      --muted: rgba(226, 234, 255, 0.68);
-      --accent: #38bdf8;
-      --gold: #fbbf24;
-      --pink: #f43f5e;
+      --bg: #0c0c0e;
+      --surface: #151518;
+      --border: rgba(255, 255, 255, 0.1);
+      --text: #f3f4f6;
+      --muted: #9ca3af;
+      --accent: #f3f4f6;
+      --gold: #d4a359;
     }
 
     * {
@@ -31,21 +30,18 @@
       min-height: 100%;
       background: var(--bg);
       color: var(--text);
-      font-family: 'Outfit', sans-serif;
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
       overflow-x: hidden;
       scroll-behavior: smooth;
     }
 
-    /* Subtle lightweight ambient gradient (zero GPU lag) */
+    /* Clean matte studio backdrop (zero neon AI gradients) */
     .ambient-bg {
       position: fixed;
       inset: 0;
       z-index: 0;
       pointer-events: none;
-      background:
-        radial-gradient(circle at 18% 14%, rgba(56, 189, 248, 0.16) 0%, transparent 48%),
-        radial-gradient(circle at 82% 76%, rgba(244, 63, 94, 0.14) 0%, transparent 50%),
-        radial-gradient(circle at 50% 45%, rgba(251, 191, 36, 0.07) 0%, transparent 55%);
+      background: radial-gradient(circle at 50% 0%, rgba(255, 255, 255, 0.035) 0%, transparent 60%);
     }
 
     /* Top sticky pill navigation */
@@ -60,24 +56,24 @@
       align-items: center;
       justify-content: space-between;
       gap: 4px;
-      padding: 6px;
-      border-radius: 999px;
-      background: rgba(10, 14, 26, 0.92);
+      padding: 5px;
+      border-radius: 14px;
+      background: rgba(21, 21, 24, 0.94);
       border: 1px solid var(--border);
-      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.55);
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
     }
 
     .nav-btn {
       flex: 1;
       text-align: center;
       padding: 8px 6px;
-      border-radius: 999px;
+      border-radius: 10px;
       border: none;
       background: transparent;
       color: var(--muted);
-      font-family: 'Syne', sans-serif;
+      font-family: 'Plus Jakarta Sans', sans-serif;
       font-size: 11px;
-      font-weight: 700;
+      font-weight: 600;
       letter-spacing: 0.04em;
       text-decoration: none;
       cursor: pointer;
@@ -85,9 +81,8 @@
     }
 
     .nav-btn.active {
-      background: linear-gradient(135deg, rgba(56, 189, 248, 0.28), rgba(244, 63, 94, 0.24));
-      color: #fff;
-      box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.2);
+      background: #f3f4f6;
+      color: #0c0c0e;
     }
 
     .nav-btn:active {
@@ -161,29 +156,27 @@
 
     .hero-tag {
       display: inline-block;
+      font-family: 'DM Mono', monospace;
       font-size: 11px;
-      font-weight: 600;
-      letter-spacing: 0.12em;
+      font-weight: 500;
+      letter-spacing: 0.08em;
       text-transform: uppercase;
-      color: var(--accent);
+      color: var(--gold);
       margin-bottom: 6px;
     }
 
     h1, h2, h3 {
-      font-family: 'Syne', sans-serif;
-      line-height: 1.3;
-      padding-bottom: 0.12em;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      line-height: 1.28;
+      padding-bottom: 0.1em;
       overflow: visible;
     }
 
     .hero-title {
       font-size: 32px;
-      font-weight: 800;
-      letter-spacing: -0.02em;
-      background: linear-gradient(120deg, #ffffff 10%, #bae6fd 55%, #fbcfe8 100%);
-      -webkit-background-clip: text;
-      background-clip: text;
-      color: transparent;
+      font-weight: 700;
+      letter-spacing: -0.025em;
+      color: #ffffff;
       margin-bottom: 10px;
     }
 
@@ -223,14 +216,13 @@
       justify-content: center;
       gap: 6px;
       padding: 12px 20px;
-      border-radius: 14px;
-      font-family: 'Syne', sans-serif;
+      border-radius: 12px;
+      font-family: 'Plus Jakarta Sans', sans-serif;
       font-size: 13px;
-      font-weight: 700;
+      font-weight: 600;
       text-decoration: none;
-      color: #05070e;
-      background: linear-gradient(135deg, #38bdf8, #818cf8);
-      box-shadow: 0 8px 20px rgba(56, 189, 248, 0.28);
+      color: #0c0c0e;
+      background: #f3f4f6;
     }
 
     .btn-secondary {
@@ -239,12 +231,12 @@
       justify-content: center;
       gap: 6px;
       padding: 12px 18px;
-      border-radius: 14px;
-      font-family: 'Syne', sans-serif;
+      border-radius: 12px;
+      font-family: 'Plus Jakarta Sans', sans-serif;
       font-size: 13px;
-      font-weight: 700;
-      color: #fff;
-      background: rgba(255, 255, 255, 0.07);
+      font-weight: 600;
+      color: #f3f4f6;
+      background: #1c1c21;
       border: 1px solid var(--border);
       cursor: pointer;
     }
@@ -305,11 +297,12 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
+      font-family: 'DM Mono', monospace;
       font-size: 11px;
-      font-weight: 600;
-      letter-spacing: 0.08em;
+      font-weight: 500;
+      letter-spacing: 0.06em;
       text-transform: uppercase;
-      color: var(--accent);
+      color: var(--muted);
       margin-bottom: 8px;
     }
 
@@ -346,10 +339,10 @@
       align-items: center;
       gap: 4px;
       padding: 6px 12px;
-      border-radius: 999px;
-      background: rgba(56, 189, 248, 0.18);
-      border: 1px solid rgba(56, 189, 248, 0.35);
-      color: #bae6fd;
+      border-radius: 8px;
+      background: #232329;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      color: #f3f4f6;
       text-decoration: none;
       font-weight: 600;
       font-size: 12px;
